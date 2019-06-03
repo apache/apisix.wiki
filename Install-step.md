@@ -2,27 +2,27 @@
 
 ```shell
 # add OpenResty source
-sudo yum install yum-utils
-sudo yum-config-manager \
+$ sudo yum install yum-utils
+$ sudo yum-config-manager \
     --add-repo https://openresty.org/package/centos/openresty.repo
 
 # install OpenResty and compile tools
-sudo yum install -y git automake autoconf gcc pcre-devel libtool \
+$ sudo yum install -y git automake autoconf gcc pcre-devel libtool \
     gcc+ gcc-c++ luarocks etcd openresty 
 
-# start etcd server
-sudo service etcd start
-
 # install apisix server
-luarocks install apisix
+$ luarocks install apisix
+
+# start etcd server
+$ sudo service etcd start
 
 # init etcd
-curl http://127.0.0.1:2379/v2/keys/apisix/routes -X PUT -d dir=true
-curl http://127.0.0.1:2379/v2/keys/apisix/upstreams -X PUT -d dir=true
-curl http://127.0.0.1:2379/v2/keys/apisix/services -X PUT -d dir=true
+$ curl http://127.0.0.1:2379/v2/keys/apisix/routes -X PUT -d dir=true
+$ curl http://127.0.0.1:2379/v2/keys/apisix/upstreams -X PUT -d dir=true
+$ curl http://127.0.0.1:2379/v2/keys/apisix/services -X PUT -d dir=true
 
 # add new route
-curl http://127.0.0.1:2379/v2/keys/apisix/routes/1 -X PUT -d value='
+$ curl http://127.0.0.1:2379/v2/keys/apisix/routes/1 -X PUT -d value='
 {
 	"methods": ["GET"],
 	"uri": "/index.html",
@@ -44,8 +44,8 @@ curl http://127.0.0.1:2379/v2/keys/apisix/routes/1 -X PUT -d value='
 }'
 
 # start apisix server
-sudo apisix init
-sudo apisix start
+$ sudo apisix init
+$ sudo apisix start
 
 # make a test
 $ curl -i http://127.0.0.1:9080/index.html
