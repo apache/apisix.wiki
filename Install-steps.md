@@ -44,7 +44,6 @@ $ curl http://127.0.0.1:2379/v2/keys/apisix/routes/1 -X PUT -d value='
 }'
 
 # start apisix server
-$ sudo apisix init
 $ sudo apisix start
 
 # make a test
