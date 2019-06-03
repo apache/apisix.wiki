@@ -1,5 +1,3 @@
-# Install
-
 ### Centos
 
 ```shell
