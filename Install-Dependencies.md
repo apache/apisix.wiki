@@ -1,7 +1,7 @@
 * [CentOS 7](#centos-7)
-* [CentOS 6](#centos-6)
-* [Debian 9](#debian-9)
 * [Ubuntu 18.04](#ubuntu-1804)
+* [Debian 9](#debian-9)
+* [CentOS 6](#centos-6)
 
 CentOS 7
 ========
@@ -20,12 +20,23 @@ sudo yum install -y git automake autoconf gcc pcre-devel libtool \
 sudo service etcd start
 ```
 
-CentOS 6
-========
+### Ubuntu 18.04
 
-TODO
+```
+# add OpenResty source
+wget -qO - https://openresty.org/package/pubkey.gpg | sudo apt-key add -
+sudo apt-get -y install software-properties-common
+sudo add-apt-repository -y "deb http://openresty.org/package/ubuntu $(lsb_release -sc) main"
+sudo apt-get update
 
-The compilation of `libr3` relies on later versions of `autoconf` and `pcre`, but the CentOS 6 comes with a lower version, will support CentOS 6 later.
+# install OpenResty, etcd and some compilation tools
+sudo apt-get install -y git etcd openresty curl luarocks
+sudo apt-get install -y check libpcre3 libpcre3-dev libjemalloc-dev \
+    libjemalloc1 build-essential libtool automake autoconf pkg-config
+
+# start etcd server
+sudo service etcd start
+```
 
 Debian 9
 ========
@@ -52,20 +63,9 @@ sudo apt-get install -y check libpcre3 libpcre3-dev libjemalloc-dev \
 nohup etcd &
 ```
 
-### Ubuntu 18.04
+CentOS 6
+========
 
-```
-# add OpenResty source
-wget -qO - https://openresty.org/package/pubkey.gpg | sudo apt-key add -
-sudo apt-get -y install software-properties-common
-sudo add-apt-repository -y "deb http://openresty.org/package/ubuntu $(lsb_release -sc) main"
-sudo apt-get update
+TODO
 
-# install OpenResty, etcd and some compilation tools
-sudo apt-get install -y git etcd openresty curl luarocks
-sudo apt-get install -y check libpcre3 libpcre3-dev libjemalloc-dev \
-    libjemalloc1 build-essential libtool automake autoconf pkg-config
-
-# start etcd server
-sudo service etcd start
-```
+The compilation of `libr3` relies on later versions of `autoconf` and `pcre`, but the CentOS 6 comes with a lower version, will support CentOS 6 later.
