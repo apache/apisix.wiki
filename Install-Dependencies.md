@@ -7,12 +7,11 @@ CentOS 7
 ========
 
 ```shell
-# add OpenResty source
+# add openresty source
 sudo yum install yum-utils
-sudo yum-config-manager \
-    --add-repo https://openresty.org/package/centos/openresty.repo
+sudo yum-config-manager --add-repo https://openresty.org/package/centos/openresty.repo
 
-# install OpenResty and compile tools
+# install openresty and compile tools
 sudo yum install -y git automake autoconf gcc pcre-devel libtool \
     gcc+ gcc-c++ luarocks etcd openresty curl
 
@@ -20,18 +19,19 @@ sudo yum install -y git automake autoconf gcc pcre-devel libtool \
 sudo service etcd start
 ```
 
-### Ubuntu 18.04
+Ubuntu 18.04
+============
 
 ```
-# add OpenResty source
+# add openresty source
 wget -qO - https://openresty.org/package/pubkey.gpg | sudo apt-key add -
 sudo apt-get -y install software-properties-common
 sudo add-apt-repository -y "deb http://openresty.org/package/ubuntu $(lsb_release -sc) main"
 sudo apt-get update
 
-# install OpenResty, etcd and some compilation tools
-sudo apt-get install -y git etcd openresty curl luarocks
-sudo apt-get install -y check libpcre3 libpcre3-dev libjemalloc-dev \
+# install openresty, etcd and some compilation tools
+sudo apt-get install -y git etcd openresty curl luarocks\
+    check libpcre3 libpcre3-dev libjemalloc-dev \
     libjemalloc1 build-essential libtool automake autoconf pkg-config
 
 # start etcd server
@@ -42,7 +42,7 @@ Debian 9
 ========
 
 ```shell
-# add OpenResty source
+# add openresty source
 wget -qO - https://openresty.org/package/pubkey.gpg | sudo apt-key add -
 sudo apt-get -y install software-properties-common
 sudo add-apt-repository -y "deb http://openresty.org/package/debian $(lsb_release -sc) openresty"
@@ -50,13 +50,13 @@ sudo apt-get update
 
 # install etcd
 wget https://github.com/etcd-io/etcd/releases/download/v3.3.13/etcd-v3.3.13-linux-amd64.tar.gz
-tar -xvf etcd-v3.3.13-linux-amd64.tar.gz
-cd etcd-v3.3.13-linux-amd64
-cp -a etcd etcdctl /usr/bin/
+tar -xvf etcd-v3.3.13-linux-amd64.tar.gz && \
+    cd etcd-v3.3.13-linux-amd64 && \
+    cp -a etcd etcdctl /usr/bin/
 
-# install OpenResty and compile tools
-sudo apt-get install -y git etcd openresty curl luarocks
-sudo apt-get install -y check libpcre3 libpcre3-dev libjemalloc-dev \
+# install openresty and compile tools
+sudo apt-get install -y git etcd openresty curl luarocks\
+    check libpcre3 libpcre3-dev libjemalloc-dev \
     libjemalloc1 build-essential libtool automake autoconf pkg-config
 
 # start etcd server
