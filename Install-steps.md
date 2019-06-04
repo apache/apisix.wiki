@@ -1,7 +1,7 @@
-* [CentOS 7](#centos_7)
-* [CentOS 6](#centos_6)
-* [Debian 9](#debian_9)
-* [Ubuntu_18.04](#ubuntu_18.04)
+* [CentOS 7](#centos-7)
+* [CentOS 6](#centos-6)
+* [Debian 9](#debian-9)
+* [Ubuntu 18.04](#ubuntu-18.04)
 
 CentOS 7
 ========
