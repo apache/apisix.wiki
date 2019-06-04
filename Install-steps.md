@@ -16,10 +16,8 @@ $ luarocks install apisix
 # start etcd server
 $ sudo service etcd start
 
-# init etcd
-$ curl http://127.0.0.1:2379/v2/keys/apisix/routes -X PUT -d dir=true
-$ curl http://127.0.0.1:2379/v2/keys/apisix/upstreams -X PUT -d dir=true
-$ curl http://127.0.0.1:2379/v2/keys/apisix/services -X PUT -d dir=true
+# start apisix server
+$ sudo apisix start
 
 # add new route
 $ curl http://127.0.0.1:2379/v2/keys/apisix/routes/1 -X PUT -d value='
@@ -42,9 +40,6 @@ $ curl http://127.0.0.1:2379/v2/keys/apisix/routes/1 -X PUT -d value='
 		}
 	}
 }'
-
-# start apisix server
-$ sudo apisix start
 
 # make a test
 $ curl -i http://127.0.0.1:9080/index.html
