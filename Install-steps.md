@@ -16,55 +16,11 @@ $ sudo yum-config-manager \
 $ sudo yum install -y git automake autoconf gcc pcre-devel libtool \
     gcc+ gcc-c++ luarocks etcd openresty curl
 
-# install apisix server
-$ luarocks install apisix
-
 # start etcd server
 $ sudo service etcd start
-
-# start apisix server
-$ sudo apisix start
-
-# add new route
-$ curl http://127.0.0.1:2379/v2/keys/apisix/routes/1 -X PUT -d value='
-{
-	"methods": ["GET"],
-	"uri": "/index.html",
-	"id": 1,
-	"plugin_config": {
-		"limit-count": {
-			"count": 2,
-			"time_window": 60,
-			"rejected_code": 503,
-			"key": "remote_addr"
-		}
-	},
-	"upstream": {
-		"type": "roundrobin",
-		"nodes": {
-			"39.97.63.215:80": 1
-		}
-	}
-}'
-
-# make a test
-$ curl -i http://127.0.0.1:9080/index.html
-HTTP/1.1 200 OK
-Content-Type: text/html
-Content-Length: 13175
-Connection: keep-alive
-X-RateLimit-Limit: 2
-X-RateLimit-Remaining: 0
-Server: APISIX web server
-Date: Mon, 03 Jun 2019 12:58:47 GMT
-Last-Modified: Wed, 24 Apr 2019 00:14:17 GMT
-ETag: "5cbfaa59-3377"
-Accept-Ranges: bytes
-
-...
 ```
 
-CentOS 6 
+CentOS 6
 ========
 
 TODO
@@ -92,52 +48,8 @@ $ sudo apt-get install -y git etcd openresty curl luarocks
 $ sudo apt-get install -y check libpcre3 libpcre3-dev libjemalloc-dev \
     libjemalloc1 build-essential libtool automake autoconf pkg-config
 
-# install apisix server
-$ luarocks install apisix
-
 # start etcd server
 $ nohup etcd &
-
-# start apisix server
-$ sudo apisix start
-
-# add new route
-$ curl http://127.0.0.1:2379/v2/keys/apisix/routes/1 -X PUT -d value='
-{
-	"methods": ["GET"],
-	"uri": "/index.html",
-	"id": 1,
-	"plugin_config": {
-		"limit-count": {
-			"count": 2,
-			"time_window": 60,
-			"rejected_code": 503,
-			"key": "remote_addr"
-		}
-	},
-	"upstream": {
-		"type": "roundrobin",
-		"nodes": {
-			"39.97.63.215:80": 1
-		}
-	}
-}'
-
-# make a test
-$ curl -i http://127.0.0.1:9080/index.html
-HTTP/1.1 200 OK
-Content-Type: text/html
-Content-Length: 13175
-Connection: keep-alive
-X-RateLimit-Limit: 2
-X-RateLimit-Remaining: 0
-Server: APISIX web server
-Date: Mon, 03 Jun 2019 12:58:47 GMT
-Last-Modified: Wed, 24 Apr 2019 00:14:17 GMT
-ETag: "5cbfaa59-3377"
-Accept-Ranges: bytes
-
-...
 ```
 
 ### Ubuntu 18.04
@@ -154,48 +66,6 @@ $ sudo apt-get install -y git etcd openresty curl luarocks
 $ sudo apt-get install -y check libpcre3 libpcre3-dev libjemalloc-dev \
     libjemalloc1 build-essential libtool automake autoconf pkg-config
 
-# install apisix server
-$ luarocks install apisix
-
 # start etcd server
 $ sudo service etcd start
-
-# start apisix server
-$ sudo apisix start
-
-# add new route
-$ curl http://127.0.0.1:2379/v2/keys/apisix/routes/1 -X PUT -d value='
-{
-	"methods": ["GET"],
-	"uri": "/index.html",
-	"id": 1,
-	"plugin_config": {
-		"limit-count": {
-			"count": 2,
-			"time_window": 60,
-			"rejected_code": 503,
-			"key": "remote_addr"
-		}
-	},
-	"upstream": {
-		"type": "roundrobin",
-		"nodes": {
-			"39.97.63.215:80": 1
-		}
-	}
-}'
-
-# make a test
-$ curl -i http://127.0.0.1:9080/index.html
-HTTP/1.1 200 OK
-Content-Type: text/html
-Content-Length: 13175
-Connection: keep-alive
-X-RateLimit-Limit: 2
-X-RateLimit-Remaining: 0
-Server: APISIX web server
-Date: Mon, 03 Jun 2019 12:58:47 GMT
-Last-Modified: Wed, 24 Apr 2019 00:14:17 GMT
-ETag: "5cbfaa59-3377"
-Accept-Ranges: bytes
 ```
