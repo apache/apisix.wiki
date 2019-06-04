@@ -8,7 +8,7 @@ $ sudo yum-config-manager \
 
 # install OpenResty and compile tools
 $ sudo yum install -y git automake autoconf gcc pcre-devel libtool \
-    gcc+ gcc-c++ luarocks etcd openresty 
+    gcc+ gcc-c++ luarocks etcd openresty curl
 
 # install apisix server
 $ luarocks install apisix
