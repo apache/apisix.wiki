@@ -1,4 +1,4 @@
-### Centos 7
+### CentOS 7
 
 ```shell
 # add OpenResty source
@@ -57,3 +57,7 @@ Accept-Ranges: bytes
 
 ...
 ```
+
+### CentOS 6 (TODO)
+
+The compilation of `libr3` relies on later versions of `autoconf` and `pcre`, but the CentOS 6 comes with a lower version, will support CentOS 6 later.
