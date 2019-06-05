@@ -14,9 +14,9 @@ sudo rpm -ivh epel-release-latest-7.noarch.rpm
 sudo yum install yum-utils
 sudo yum-config-manager --add-repo https://openresty.org/package/centos/openresty.repo
 
-# install openresty and compile tools
-sudo yum install -y git automake autoconf gcc pcre-devel libtool \
-    gcc+ gcc-c++ luarocks etcd openresty curl
+# install openresty, etcd and some compilation tools
+sudo yum install -y etcd openresty curl git automake autoconf \
+    gcc pcre-devel libtool gcc+ gcc-c++ luarocks 
 
 # start etcd server
 sudo service etcd start
@@ -25,7 +25,7 @@ sudo service etcd start
 Ubuntu 18.04
 ============
 
-```
+```shell
 # add openresty source
 wget -qO - https://openresty.org/package/pubkey.gpg | sudo apt-key add -
 sudo apt-get -y install software-properties-common
@@ -57,7 +57,7 @@ tar -xvf etcd-v3.3.13-linux-amd64.tar.gz && \
     cd etcd-v3.3.13-linux-amd64 && \
     cp -a etcd etcdctl /usr/bin/
 
-# install openresty and compile tools
+# install openresty, etcd and some compilation tools
 sudo apt-get install -y git etcd openresty curl luarocks\
     check libpcre3 libpcre3-dev libjemalloc-dev \
     libjemalloc1 build-essential libtool automake autoconf pkg-config
