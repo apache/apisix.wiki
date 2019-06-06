@@ -16,7 +16,7 @@ sudo yum-config-manager --add-repo https://openresty.org/package/centos/openrest
 
 # install openresty, etcd and some compilation tools
 sudo yum install -y etcd openresty curl git automake autoconf \
-    gcc pcre-devel libtool gcc+ gcc-c++ luarocks 
+    gcc pcre-devel libtool gcc-c++ luarocks 
 
 # start etcd server
 sudo service etcd start
