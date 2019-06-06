@@ -7,6 +7,7 @@ CentOS 7
 ========
 
 ```shell
+# install epel, `luarocks` need it.
 wget http://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 sudo rpm -ivh epel-release-latest-7.noarch.rpm
 
