@@ -36,7 +36,7 @@ sudo apt-get update
 # install openresty, etcd and some compilation tools
 sudo apt-get install -y git etcd openresty curl luarocks\
     check libpcre3 libpcre3-dev libjemalloc-dev \
-    libjemalloc1 build-essential libtool automake autoconf pkg-config
+    libjemalloc1 build-essential libtool automake autoconf pkg-config cmake
 
 # start etcd server
 sudo service etcd start
