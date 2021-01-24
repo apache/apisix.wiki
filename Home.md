@@ -1,1 +1,1 @@
-Welcome to the incubator-apisix wiki!
+Welcome to the Apache APISIX wiki!
