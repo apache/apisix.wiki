@@ -138,7 +138,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **导师**：Sylvia Su
 
-**联系方式：\*\***[sylviasu@apache.org](mailto:sylviasu@apache.org)\*\*
+**联系方式**：[sylviasu@apache.org](mailto:sylviasu@apache.org)
 
 - **项目产出要求**：
 
