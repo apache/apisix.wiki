@@ -1,3 +1,5 @@
+# 开源之夏 2022 项目提案
+
 ## 活动简介
 
 开源之夏（全称：开源软件供应链点亮计划——暑期 2022）是由中国科学院软件研究所与 OpenEuler 社区共同主办的一项面向高校学生的**暑期在线活动**，旨在鼓励在校学生积极参与开源软件的开发维护，促进优秀开源软件社区的蓬勃发展。主办方联合各大开源社区，针对重要开源软件的开发与维护提供项目，并**向全球高校学生开放报名**。
@@ -28,15 +30,15 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 ### 1. 基于 xRPC 实现 dubbo 2 协议的代理功能
 
-- **项目描述：**基于 Apache APISIX 的 xRPC 框架实现 dubbo 2 协议的代理功能，需要能根据配置动态路由，并增强其可观测性。
+- **项目描述**：基于 Apache APISIX 的 xRPC 框架实现 dubbo 2 协议的代理功能，需要能根据配置动态路由，并增强其可观测性。
 
-- **难度：**进阶
+- **难度**：进阶
 
-- **导师：**罗泽轩
+- **导师**：罗泽轩
 
-- **联系方式：**[spacewander@apache.org](mailto:spacewander@apache.org)
+- **联系方式**：[spacewander@apache.org](mailto:spacewander@apache.org)
 
-- **项目产出要求：**
+- **项目产出要求**：
 
   - 支持根据配置（service_name \ version 等）进行动态路由
 
@@ -44,7 +46,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 为上述功能提供详尽的文档。
 
-- **项目技术要求：**
+- **项目技术要求**：
 
   - 能够跑通多个 Dubbo 官方的示例
 
@@ -52,15 +54,15 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 ### 2. 集成 OpenFunction 至 Apache APISIX
 
-**项目描述：**[OpenFunction](https://openfunction.dev/) 是一个云原生的开源 FaaS 平台，旨在让开发者聚焦于业务逻辑而无需关心运行时的环境和设施。Apache APISIX 是一个开源的云原生 API 网关。本项目将结合二者，进而能够让用户通过 Apache APISIX 代理托管在 OpenFunction 之上的函数，从而触发函数的运行。
+**项目描述**：[OpenFunction](https://openfunction.dev/) 是一个云原生的开源 FaaS 平台，旨在让开发者聚焦于业务逻辑而无需关心运行时的环境和设施。Apache APISIX 是一个开源的云原生 API 网关。本项目将结合二者，进而能够让用户通过 Apache APISIX 代理托管在 OpenFunction 之上的函数，从而触发函数的运行。
 
-**难度：**进阶
+**难度**：进阶
 
-**导师：**张超
+**导师**：张超
 
-**联系方式：**[tokers@apache.org](mailto:tokers@apache.org)
+**联系方式**：[tokers@apache.org](mailto:tokers@apache.org)
 
-- **项目产出要求：**
+- **项目产出要求**：
 
   - 向 Apache APISIX 提交实现 OpenFunction 插件的 PR，并在经过代码评审后合并进入主干分支
 
@@ -68,7 +70,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 输出一篇博客介绍 Apache APISIX 是如何集成 OpenFunction 的
 
-- **项目技术要求：**
+- **项目技术要求**：
 
   - 建议实现时采用小步快跑的模式，拆分若干个 PR 进行提交（小 PR 更易于评审，且效率更高）
 
@@ -76,15 +78,15 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 ### 3. 为 APISIX Dashboard V3 实现用户认证框架及权限管理示例
 
-**项目描述：**在当前 APISIX Dashboard v2 中提供基础的用户名密码认证方式，没有权限管理方案。因此需要实现一个认证及权限框架，用于对这些模块进行非侵入式扩展。
+**项目描述**：在当前 APISIX Dashboard v2 中提供基础的用户名密码认证方式，没有权限管理方案。因此需要实现一个认证及权限框架，用于对这些模块进行非侵入式扩展。
 
-**难度：**基础
+**难度**：基础
 
-**导师：**白泽平
+**导师**：白泽平
 
-**联系方式：**[bzp2010@apache.org](mailto:bzp2010@apache.org)
+**联系方式**：[bzp2010@apache.org](mailto:bzp2010@apache.org)
 
-- **项目产出要求：**
+- **项目产出要求**：
 
   - 实现认证、权限框架
 
@@ -92,7 +94,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 完善开发文档
 
-- **项目技术要求：**
+- **项目技术要求**：
 
   - 任务需要进行拆分，使用 GitHub PR 逐步进行
 
@@ -100,21 +102,21 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 ### 4. 支持 Gateway API 中的 TCPRoute，完成 4 层流量转发
 
-**项目描述：**Apache APISIX Ingress controller 是一个使用 Apache APISIX 作为数据面的 Kubernetes Ingress controller 实现。Gateway API 旨在通过许多供应商实现并具有广泛行业支持的富有表现力、可扩展和面向角色的接口来发展 Kubernetes 服务网络。
+**项目描述**：Apache APISIX Ingress controller 是一个使用 Apache APISIX 作为数据面的 Kubernetes Ingress controller 实现。Gateway API 旨在通过许多供应商实现并具有广泛行业支持的富有表现力、可扩展和面向角色的接口来发展 Kubernetes 服务网络。
 
-**难度：**进阶
+**难度**：进阶
 
-**导师：**张晋涛
+**导师**：张晋涛
 
-**联系方式：**[zhangjintao@apache.org](mailto:zhangjintao@apache.org)
+**联系方式**：[zhangjintao@apache.org](mailto:zhangjintao@apache.org)
 
-- **项目产出要求：**
+- **项目产出要求**：
 
   - 使 APISIX Ingress controller 可以使用 Gateway API 中的 TCPRoute 配置 4 层流量代理
 
   - 完整的 e2e test case
 
-- **项目技术要求：**
+- **项目技术要求**：
 
   - 需要熟悉基于 Kubernetes 的 controller 开发
 
@@ -122,23 +124,23 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 ### 5. Apache APISIX 中文技术文档的重构与优化
 
-**项目描述：**近一年来，Apache APISIX 新增了多个插件，目前已支持 70+ 插件。在 [apisix.apache.org](http://apisix.apache.org/) 增加了文档站的支持后，由于文档整体数量较多，在内容质量的呈现方面却有些滞后。之前中文文档的内容编写者众多且风格不统一，部分内容也会出现细节性的错误等，所以目前 APISIX 中文技术文档的内容上依然有很大的优化空间，我们希望在文档可读性和内容准确性上呈现出更好的一面。
+**项目描述**：近一年来，Apache APISIX 新增了多个插件，目前已支持 70+ 插件。在 [apisix.apache.org](http://apisix.apache.org/) 增加了文档站的支持后，由于文档整体数量较多，在内容质量的呈现方面却有些滞后。之前中文文档的内容编写者众多且风格不统一，部分内容也会出现细节性的错误等，所以目前 APISIX 中文技术文档的内容上依然有很大的优化空间，我们希望在文档可读性和内容准确性上呈现出更好的一面。
 
 该项目主要是对目前 Apache APISIX 官网文档最新版本的中文内容进行调整，涉及 Plugins 插件内容下 Security 和 Traffic 两个模块中的内容（共计 19 篇；如有项目优先级调整，则更换为同插件目录下 Obeservability 模块内容，共计 21 篇）。
 
 文字量上翻译成中文篇幅短的预计不到 1000 字/篇，篇幅长的大概在 2000-3000 字/篇左右。算上预热期在内，4 个月完成 20 篇文档，大概每周可进行一篇文档的调整与输出，在时间上对于学生来说还算比较宽裕。
 
-**难度：**基础
+**难度**：基础
 
-**导师：**Sylvia Su
+**导师**：Sylvia Su
 
 **联系方式：\*\***[sylviasu@apache.org](mailto:sylviasu@apache.org)\*\*
 
-- **项目产出要求：**
+- **项目产出要求**：
 
 阅读并熟悉 APISIX 英文技术文档后，对中文技术文档的内容产出有一定思路。完成目前中文技术文档的内容重构与优化，保证内容符合社区写作标准且格式统一，内容通俗易懂同时对 APISIX 项目初学者友好，最重要是保证内容的准确性。最终发布至 Apache APISIX 官方文档站供开源爱好者参考使用。
 
-- **项目技术要求：**
+- **项目技术要求**：
 
   - 熟练使用 Markdown、Git 与各类编辑器和 GitHub 网站
 
@@ -146,15 +148,15 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 ### 6. Apache APISIX Dashboard V3
 
-**项目描述：**Apache APISIX 即将迎来 V3 版本，而 Apache APISIX Dashboard 也需要对 V3 版本进行适配，借此机会，我们需要将 Dashboard 的前端部分进行重构，以解决历史问题，并带来更好的体验。
+**项目描述**：Apache APISIX 即将迎来 V3 版本，而 Apache APISIX Dashboard 也需要对 V3 版本进行适配，借此机会，我们需要将 Dashboard 的前端部分进行重构，以解决历史问题，并带来更好的体验。
 
-**难度：**进阶
+**难度**：进阶
 
-**导师：**杨陶
+**导师**：杨陶
 
-**联系方式：**[iskyex@outlook.com](mailto:iskyex@outlook.com)
+**联系方式**：[iskyex@outlook.com](mailto:iskyex@outlook.com)
 
-- **项目产出要求：**
+- **项目产出要求**：
 
   - 使用 TypeScript 作为主要的编程语言
 
@@ -164,7 +166,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 协助解决项目中现存的 issue
 
-- **项目技术要求：**
+- **项目技术要求**：
 
   - 熟悉 TypeScript、React、NodeJS，以及相关生态
 
@@ -176,15 +178,15 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 ### 7. Apache APISIX Dashboard 支持 Openid-Connect 协议登陆
 
-**项目描述：**OpenID-Connect 是一套基于 OAuth2.0 协议的轻量级规范，OpenID-Connect 允许客户端基于授权服务器或身份提供商（IdP）进行的身份验证来验证最终用户的身份，并获得用户的相关信息。Apache APISIX Dashboard 支持以 OpenID-Connect 协议对接其他身份提供商，例如 Okta，Auth0 等平台，从而实现无需在控制面保存账号密码即可轻松登陆。
+**项目描述**：OpenID-Connect 是一套基于 OAuth2.0 协议的轻量级规范，OpenID-Connect 允许客户端基于授权服务器或身份提供商（IdP）进行的身份验证来验证最终用户的身份，并获得用户的相关信息。Apache APISIX Dashboard 支持以 OpenID-Connect 协议对接其他身份提供商，例如 Okta，Auth0 等平台，从而实现无需在控制面保存账号密码即可轻松登陆。
 
-**难度：**进阶
+**难度**：进阶
 
-**导师：**朱欣欣
+**导师**：朱欣欣
 
-**联系方式：**[starsz@apache.org](mailto:starsz@apache.org)
+**联系方式**：[starsz@apache.org](mailto:starsz@apache.org)
 
-- **项目产出要求：**
+- **项目产出要求**：
 
   - 向 Apache APISIX Dashboard 提交支持 OpenID-Connect 协议功能的 PR，并在经过代码评审后合并进入主分支
 
@@ -192,7 +194,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 向 Apache APISIX Dashboard 提交功能使用文档，并在评审和合并进入主干分支
 
-- **项目技术要求：**
+- **项目技术要求**：
 
   - 建议实现时采用小步快跑的模式，拆分若干个 PR 进行提交（小 PR 更易于评审，且效率更高）
 
@@ -200,15 +202,15 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 ### 8. Apache APISIX profile 工具
 
-**项目描述：**目前，Apache APISIX 没有一个非常有用的配置文件工具来分析 CPU 或内存，开发人员只能使用基准测试或打印日志来分析 Apache APISIX。使用 eBPF 为 Apache APISIX 创建配置文件工具，使用 eBPF 捕获 Apache APISIX 中的 Lua 调用堆栈信息，并将其绘制成 CPU 火焰图。
+**项目描述**：目前，Apache APISIX 没有一个非常有用的配置文件工具来分析 CPU 或内存，开发人员只能使用基准测试或打印日志来分析 Apache APISIX。使用 eBPF 为 Apache APISIX 创建配置文件工具，使用 eBPF 捕获 Apache APISIX 中的 Lua 调用堆栈信息，并将其绘制成 CPU 火焰图。
 
-**难度：**进阶
+**难度**：进阶
 
-**导师：**厉辉
+**导师**：厉辉
 
-**联系方式：**[yousa@apache.org](mailto:yousa@apache.org)
+**联系方式**：[yousa@apache.org](mailto:yousa@apache.org)
 
-- **项目产出要求：**
+- **项目产出要求**：
 
   - 使用 eBPF 捕获和解析 Apache APISIX 中的 lua 调用堆栈信息，对其进行汇总并生成 cpu 火焰图
 
@@ -218,7 +220,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 支持获取 Apache APISIX Openresty luajit 32/luajit 64 模式
 
-- **项目技术要求：**
+- **项目技术要求**：
 
   - 熟悉 Lua/C
 
