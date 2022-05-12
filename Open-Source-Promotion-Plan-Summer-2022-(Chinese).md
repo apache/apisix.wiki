@@ -26,6 +26,10 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 - 项目申请书的质量是被选中的主要因素：仔细阅读申请要求，提交申请材料。
 
+## 微信群
+
+<img src="https://user-images.githubusercontent.com/2106987/167983317-22dc5166-5b59-4c5b-bcf8-f0f7c9ec4ac1.png" alt="OSPP 2022" width="150px" />
+
 ## 社区项目一览
 
 ### 1. 基于 xRPC 实现 dubbo 2 协议的代理功能
@@ -227,6 +231,3 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
   - 对 eBPF 和 Openresty 有一些了解
 
   - 对 profiling 有一定了解
-
-## 微信群
-![image](https://user-images.githubusercontent.com/2106987/167983317-22dc5166-5b59-4c5b-bcf8-f0f7c9ec4ac1.png)
