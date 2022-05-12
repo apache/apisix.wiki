@@ -133,7 +133,7 @@ The amount of text translated into Chinese is expected to be less than 1000 word
 
 - **Mentor of Project:** Sylvia Su
 
-- **Contact Information:** [sylviasu@apache.org](mailto:sylviasu@apache.org)**
+- **Contact Information:** [sylviasu@apache.org](mailto:sylviasu@apache.org)
 
 - **Output Requirements:**
 
