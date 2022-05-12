@@ -15,15 +15,15 @@ THE Apache APISIX community has recommended several selected project topics to t
 
 ## Project Application Recommendations
 
-- Read the [Student Guide](https://summer-ospp.ac.cn/help/student/) carefully.
+**Read the [Student Guide](https://summer-ospp.ac.cn/help/student/) carefully.**
 
 Please communicate with your mentor: Each project comes with the mentor's contact information, so it is recommended that you contact your mentor first by email after you apply.
 
-- Understand the OSPP 2022: Read the guidelines, [event schedule](https://summer-ospp.ac.cn/help/timeline/), etc.
+**Understand the OSPP 2022: Read the guidelines, [event schedule](https://summer-ospp.ac.cn/help/timeline/), etc.**
 
 Carefully check the community's documents the list of projects provided by the community, and be familiar with the community's participation methods, communication channels, community software design documents, community open source repository, etc.
 
-- Carefully prepare the project application. No matter which school or significant you come from, the quality of the project application is the main factor to be selected.
+**Carefully prepare the project application. No matter which school or significant you come from, the quality of the project application is the main factor to be selected.**
 
 ## Project List
 
