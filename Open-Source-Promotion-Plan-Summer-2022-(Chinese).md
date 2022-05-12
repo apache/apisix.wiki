@@ -42,7 +42,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 - **联系方式**：[spacewander@apache.org](mailto:spacewander@apache.org)
 
-- **项目产出要求**：
+**项目产出要求**：
 
   - 支持根据配置（service_name \ version 等）进行动态路由
 
@@ -50,7 +50,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 为上述功能提供详尽的文档。
 
-- **项目技术要求**：
+**项目技术要求**：
 
   - 能够跑通多个 Dubbo 官方的示例
 
@@ -66,7 +66,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **联系方式**：[tokers@apache.org](mailto:tokers@apache.org)
 
-- **项目产出要求**：
+**项目产出要求**：
 
   - 向 Apache APISIX 提交实现 OpenFunction 插件的 PR，并在经过代码评审后合并进入主干分支
 
@@ -74,7 +74,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 输出一篇博客介绍 Apache APISIX 是如何集成 OpenFunction 的
 
-- **项目技术要求**：
+**项目技术要求**：
 
   - 建议实现时采用小步快跑的模式，拆分若干个 PR 进行提交（小 PR 更易于评审，且效率更高）
 
@@ -90,7 +90,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **联系方式**：[bzp2010@apache.org](mailto:bzp2010@apache.org)
 
-- **项目产出要求**：
+**项目产出要求**：
 
   - 实现认证、权限框架
 
@@ -98,7 +98,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 完善开发文档
 
-- **项目技术要求**：
+**项目技术要求**：
 
   - 任务需要进行拆分，使用 GitHub PR 逐步进行
 
@@ -114,13 +114,13 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **联系方式**：[zhangjintao@apache.org](mailto:zhangjintao@apache.org)
 
-- **项目产出要求**：
+**项目产出要求**：
 
   - 使 APISIX Ingress controller 可以使用 Gateway API 中的 TCPRoute 配置 4 层流量代理
 
   - 完整的 e2e test case
 
-- **项目技术要求**：
+**项目技术要求**：
 
   - 需要熟悉基于 Kubernetes 的 controller 开发
 
@@ -140,11 +140,11 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **联系方式**：[sylviasu@apache.org](mailto:sylviasu@apache.org)
 
-- **项目产出要求**：
+**项目产出要求**：
 
 阅读并熟悉 APISIX 英文技术文档后，对中文技术文档的内容产出有一定思路。完成目前中文技术文档的内容重构与优化，保证内容符合社区写作标准且格式统一，内容通俗易懂同时对 APISIX 项目初学者友好，最重要是保证内容的准确性。最终发布至 Apache APISIX 官方文档站供开源爱好者参考使用。
 
-- **项目技术要求**：
+**项目技术要求**：
 
   - 熟练使用 Markdown、Git 与各类编辑器和 GitHub 网站
 
@@ -160,7 +160,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **联系方式**：[iskyex@outlook.com](mailto:iskyex@outlook.com)
 
-- **项目产出要求**：
+**项目产出要求**：
 
   - 使用 TypeScript 作为主要的编程语言
 
@@ -170,7 +170,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 协助解决项目中现存的 issue
 
-- **项目技术要求**：
+**项目技术要求**：
 
   - 熟悉 TypeScript、React、NodeJS，以及相关生态
 
@@ -190,7 +190,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **联系方式**：[starsz@apache.org](mailto:starsz@apache.org)
 
-- **项目产出要求**：
+**项目产出要求**：
 
   - 向 Apache APISIX Dashboard 提交支持 OpenID-Connect 协议功能的 PR，并在经过代码评审后合并进入主分支
 
@@ -198,7 +198,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 向 Apache APISIX Dashboard 提交功能使用文档，并在评审和合并进入主干分支
 
-- **项目技术要求**：
+**项目技术要求**：
 
   - 建议实现时采用小步快跑的模式，拆分若干个 PR 进行提交（小 PR 更易于评审，且效率更高）
 
@@ -214,7 +214,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **联系方式**：[yousa@apache.org](mailto:yousa@apache.org)
 
-- **项目产出要求**：
+**项目产出要求**：
 
   - 使用 eBPF 捕获和解析 Apache APISIX 中的 lua 调用堆栈信息，对其进行汇总并生成 cpu 火焰图
 
@@ -224,7 +224,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
   - 支持获取 Apache APISIX Openresty luajit 32/luajit 64 模式
 
-- **项目技术要求**：
+**项目技术要求**：
 
   - 熟悉 Lua/C
 
