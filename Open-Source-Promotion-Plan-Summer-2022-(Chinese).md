@@ -227,3 +227,6 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
   - 对 eBPF 和 Openresty 有一些了解
 
   - 对 profiling 有一定了解
+
+## 微信群
+![image](https://user-images.githubusercontent.com/2106987/167983317-22dc5166-5b59-4c5b-bcf8-f0f7c9ec4ac1.png)
