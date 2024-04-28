@@ -38,17 +38,17 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **导师**：温铭
 
-**联系方式**：[wenming@apache.org](mailto:wenming@apache.org)
+**联系方式**：<wenming@apache.org>
 
 **技术领域标签**：Cloud Native
 
 **编程语言标签**：Lua, Perl
 
-**项目仓库**：[[GitHub - apache/apisix: The Cloud-Native API Gateway](https://github.com/apache/apisix)]([GitHub - apache/apisix: The Cloud-Native API Gateway](https://github.com/apache/apisix))
+**项目仓库**：[https://github.com/apache/apisix](https://github.com/apache/apisix)
 
 **项目产出要求**：
 
-- 增强现有的 Secrets 模块，让 Apache APISIX 可以支持 Vault 的namespace 功能 
+- 增强现有的 Secrets 模块，让 Apache APISIX 可以支持 Vault 的namespace 功能
 
 - 产出包括：代码实现、文档、测试案例和集成过程
 
@@ -70,13 +70,13 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **导师**：白泽平
 
-**联系方式**：[bzp2010@apache.org](mailto:bzp2010@apache.org)
+**联系方式**：<bzp2010@apache.org>
 
 **技术领域标签**：Cloud Native
 
 **编程语言标签**：Lua
 
-**项目仓库**：[[GitHub - apache/apisix: The Cloud-Native API Gateway](https://github.com/apache/apisix)]([GitHub - apache/apisix: The Cloud-Native API Gateway](https://github.com/apache/apisix))
+**项目仓库**：[https://github.com/apache/apisix](https://github.com/apache/apisix)
 
 **项目产出要求**：
 
@@ -104,23 +104,23 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **导师**：孙毅
 
-**联系方式**：[sunyi@apache.org](mailto:sunyi@apache.org)
+**联系方式**：<sunyi@apache.org>
 
 **技术领域标签**：Cloud Native
 
 **编程语言标签**：Go, Typescript
 
-**项目仓库**：[[GitHub - apache/apisix: The Cloud-Native API Gateway](https://github.com/apache/apisix)]([GitHub - apache/apisix: The Cloud-Native API Gateway](https://github.com/apache/apisix))
+**项目仓库**：[https://github.com/apache/apisix](https://github.com/apache/apisix)
 
-**项目产出要求**：将 APISIX Dashboard 适配到 APISIX 最新版本（v3.9） 
+**项目产出要求**：将 APISIX Dashboard 适配到 APISIX 最新版本（v3.9）
 
 **项目技术要求**：
 
 - 熟练使用 Git 协作，最好参与过开源项目，提交过 PR
 
--  熟悉 React 框架及相关工具链，使用 Antd 框架做过项目
+- 熟悉 React 框架及相关工具链，使用 Antd 框架做过项目
 
--  熟悉集成测试流程，熟悉使用 Cypress 测试框架
+- 熟悉集成测试流程，熟悉使用 Cypress 测试框架
 
 - 掌握服务端语言，Go 优先
 
@@ -132,18 +132,18 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 **导师**：Ashish Tiwari
 
-**联系方式**：[ashishtiwari@apache.org](mailto:ashishtiwari@apache.org)
+**联系方式**：<ashishtiwari@apache.org>
 
 **技术领域标签**：Kubernetes，Cloud Native
 
 **编程语言标签**：Go
 
-**项目仓库**：[[GitHub - apache/apisix-ingress-controller: APISIX Ingress Controller for Kubernetes](https://github.com/apache/apisix-ingress-controller)]([GitHub - apache/apisix-ingress-controller: APISIX Ingress Controller for Kubernetes](https://github.com/apache/apisix-ingress-controller))
+**项目仓库**：[https://github.com/apache/apisix-ingress-controller](https://github.com/apache/apisix-ingress-controller)
 
 **项目产出要求**：APISIX Ingress Controller 对 Gateway API 的支持达到 GA 状态
 
 **项目技术要求**：
 
--  对 API 网关和 k8s 有基本的了解
+- 对 API 网关和 k8s 有基本的了解
 
--  熟悉 GitHub 协作，顺畅的英文沟通
+- 熟悉 GitHub 协作，顺畅的英文沟通
