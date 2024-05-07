@@ -26,7 +26,9 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 ## 微信群
 
-<img src="https://static.apiseven.com/uploads/2024/04/28/zWuCRAiK_ospp-wechat-group-1.jpg" alt="OSPP 2024" width="150px" />
+请添加 APISIX 微信号（apisix）找工作人员拉你进群，或者直接扫描下方二维码进群。
+
+<img src="https://static.apiseven.com/uploads/2024/05/07/RYAoRRHe_20240507-140239.jpeg" alt="OSPP 2024" width="150px" />
 
 ## 社区项目一览
 
