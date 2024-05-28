@@ -28,7 +28,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 请添加 APISIX 微信号（apisix）或扫描下方二维码添加工作人员申请入群。
 
-![APISIX WeChat](https://static.apiseven.com/uploads/2024/05/07/dE2zxiGw_apisix-wechat.jpg)
+<img src="https://static.apiseven.com/uploads/2024/05/07/dE2zxiGw_apisix-wechat.jpg" alt="APISIX WeChat" width="150px" />
 
 ## 社区项目一览
 
