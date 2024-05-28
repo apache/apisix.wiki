@@ -24,12 +24,6 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 - 项目申请书的质量是被选中的主要因素：仔细阅读申请要求，提交申请材料。
 
-## 微信群
-
-请添加 APISIX 微信号（apisix）找工作人员拉你进群，或者直接扫描下方二维码进群。
-
-<img src="https://static.apiseven.com/uploads/2024/05/07/RYAoRRHe_20240507-140239.jpeg" alt="OSPP 2024" width="150px" />
-
 ## 社区项目一览
 
 ### 1. 集成 AWS 和 GCP 的 Secrets Manager
