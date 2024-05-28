@@ -32,35 +32,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 ## 社区项目一览
 
-### 1. 支持 HashiCorp Vault 的 Namespace
-
-**项目描述**：密钥管理复杂性和安全性是企业面临的挑战之一，Vault 作为业界领先的密钥管理解决方案，其 namespace 功能为不同团队或应用提供了隔离的密钥空间。通过将 Vault 的 namespace 功能集成到 APISIX 中，将极大提升 APISIX 社区在密钥管理方面的能力，使得用户可以更加灵活地管理和控制密钥的访问权限。
-
-**难度**：进阶
-
-**导师**：温铭
-
-**联系方式**：<wenming@apache.org>
-
-**技术领域标签**：Cloud Native
-
-**编程语言标签**：Lua, Perl
-
-**项目仓库**：[https://github.com/apache/apisix](https://github.com/apache/apisix)
-
-**项目产出要求**：
-
-- 增强现有的 Secrets 模块，让 Apache APISIX 可以支持 Vault 的namespace 功能
-
-- 产出包括：代码实现、文档、测试案例和集成过程
-
-**项目技术要求**：
-
-- 对 API 网关和 Vault 有基本的了解
-
-- 熟悉 GitHub 协作，基础的英文阅读
-
-### 2. 集成 AWS 和 GCP 的 Secrets Manager
+### 1. 集成 AWS 和 GCP 的 Secrets Manager
 
 **项目描述**：众多企业都在使用 AWS 和 GCP 的云服务，并且依赖于这些平台提供的 secret manager 来管理敏感信息。将 Apache APISIX 与这些 secret manager 集成，可以简化用户在 APISIX 中使用敏感信息的流程，让用户更加便捷地管理和使用存储在云端的敏感信息，提高整体系统的安全性和易用性。
 
@@ -96,7 +68,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 - 英文文档阅读 & 基础英文写作（文档方面）
 
-### 3. 重构 APISIX Dashboard 以兼容最新版 Apache APISIX
+### 2. 重构 APISIX Dashboard 以兼容最新版 Apache APISIX
 
 **项目描述**：APISIX Dashboard 作为 Apache APISIX 的核心组件，在用户操作中扮演着关键角色。本项目的目标是对 APISIX Dashboard 进行重构，以确保其与 APISIX 的最新版本紧密集成，实现无缝管理体验。这一重构挑战着眼于移除原有的 Manager API，取而代之与 APISIX 的 Admin API 对接，随后配置和部署带有 Admin API 的 APISIX，供 APISIX Dashboard 对接。
 
@@ -126,7 +98,7 @@ Apache APISIX 是一个动态、实时、高性能的开源 API 网关，提供�
 
 - 掌握服务端语言，Go 优先
 
-### 4. APISIX Ingress Controller 支持 Gateway API 到 GA 状态
+### 3. APISIX Ingress Controller 支持 Gateway API 到 GA 状态
 
 **项目描述**：Gateway API  是一个新的 Kubernetes API，用于配置和管理网络边界的入口（如 Ingress、LoadBalancer 等）。与传统的 Ingress Controller 不同，Gateway API 提供了更灵活、更强大的方式来定义和管理应用程序的网络入口。APISIX ingress controller 实现了对 Gateway API 的部分支持，状态是 beta，需要在这个项目中做更完善的支持，达到 GA 的状态。
 
