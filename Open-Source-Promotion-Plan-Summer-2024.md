@@ -26,35 +26,7 @@ The Apache APISIX community has recommended several selected project topics to t
 
 ## Projects
 
-### 1. Support Namespace of HashiCorp Vault
-
-**Project Description**: Key management complexity and security are among the challenges faced by enterprises. HashiCorp Vault, as a leading key management solution in the industry, offers namespace functionality that provides isolated key spaces for different teams or applications. Integrating Vault's namespace functionality into APISIX can greatly enhance the key management capabilities of the APISIX community, enabling users to have more flexibility in managing and controlling access permissions to keys.
-
-**Project Difficulty**: Advanced
-
-**Project Mentor**: Ming Wen
-
-**Email**: <wenming@apache.org>
-
-**Technical Domain Labels**: Cloud Native
-
-**Programming Language Labels**: Lua, Perl
-
-**Project Repository**: [https://github.com/apache/apisix](https://github.com/apache/apisix)
-
-**Project Output Requirements**:
-
-- Enhance the existing Secrets module to enable Apache APISIX to support Vault's namespace functionality in the project.
-
-- The project deliverables include code implementation, documentation, test cases, and integration procedures.
-
-**Project Technical Requirements**:
-
-- Possess a basic understanding of API gateways and HashiCorp Vault.
-
-- Be familiar with GitHub collaboration and have basic proficiency in English reading.
-
-### 2. Integrating Secrets Manager of AWS and GCP
+### 1. Integrating Secrets Manager of AWS and GCP
 
 **Project Description**: Many enterprises are utilizing cloud services from AWS and GCP, relying on the secret manager provided by these platforms to handle sensitive information. Integrating Apache APISIX with these secret managers can streamline the process of using sensitive information within APISIX, enabling users to manage and utilize cloud-stored sensitive data more conveniently, thus enhancing the overall security and usability of the system.
 
@@ -88,7 +60,7 @@ In this project, a deep understanding of the functionalities of AWS and GCP is r
 
 - Possess reading and writing skills for English documentation.
 
-### 3. Refactoring APISIX Dashboard for Compatibility with the Latest Apache APISIX Version
+### 2. Refactoring APISIX Dashboard for Compatibility with the Latest Apache APISIX Version
 
 **Project Description**: The APISIX Dashboard, as a core component of Apache APISIX, plays a crucial role in user operations. The goal of this project is to refactor the APISIX Dashboard to ensure seamless integration with the latest version of APISIX, providing users with a smooth management experience. This refactoring focuses on removing the existing Manager API and replacing it with the Admin API of APISIX. Subsequently, configuring and deploying APISIX with the Admin API enabled for integration with the APISIX Dashboard.
 
@@ -120,7 +92,7 @@ Adapt the APISIX Dashboard to the latest version of Apache APISIX (v3.9).
 
 - Exhibit proficiency in at least one server-side programming language, with a preference for Go programming skills.
 
-### 4. Support Gateway API to General Availability (GA) status in APISIX Ingress Controller
+### 3. Support Gateway API to General Availability (GA) status in APISIX Ingress Controller
 
 **Project Description**: The Gateway API is a new Kubernetes API specifically designed for configuring and managing network entry points, such as Ingress and Load Balancer. Compared to traditional Ingress Controllers, the Gateway API offers more flexible and powerful options, simplifying the definition and management of application network entry points. Although the APISIX Ingress Controller has partially implemented support for the Gateway API, it is currently in beta status. This project aims to achieve more comprehensive functionality support and transition it to General Availability (GA) status.
 
